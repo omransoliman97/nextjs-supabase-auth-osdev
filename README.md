@@ -1,4 +1,4 @@
-# Supabase Custom Auth Template
+# Supabase Auth Template
 
 A complete Next.js authentication template with Supabase including all auth providers.
 
@@ -9,7 +9,7 @@ Link: Coming Soon
 
 ## 📸 Gallery
 
-[![View Gallery](https://picflow.media/images/resized/1920x1080q85/561e179d-513e-4b28-9b50-9f692b25df6e.jpg)](https://omransolimantech.picflow.com/l4xBweWk4EptMK8U)
+[![View Gallery](https://picflow.media/images/resized/1920x1080q85/5f20ecde-0276-460d-a2a9-9c919ed92cd5.jpg)](https://omransolimantech.picflow.com/l4xBweWk4EptMK8U)
 
 **[Click image or here to view full gallery →](https://omransolimantech.picflow.com/l4xBweWk4EptMK8U)**
 
